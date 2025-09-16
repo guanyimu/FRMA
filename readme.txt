@@ -1,0 +1,1 @@
+run main.py to train mujoco agent with FRMA
